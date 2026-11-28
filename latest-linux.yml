@@ -1,9 +1,9 @@
-version: 1.0.6
+version: 1.0.7
 files:
   - url: mterm-linux.AppImage
-    sha512: pYRErNE+RkVyD1XlUQBLJNNY4NjS6Pa05/u4VXtxeY56z0RLNowYmwbvMgd9hhPY1qIOA2qNJrfbDNh4qg+OHQ==
-    size: 111865305
-    blockMapSize: 118253
+    sha512: Gog0pFkyqSMw4LuW27r/7y1uvLaJJVoBq+UKVgg+nU1TGVvkZv1xQUTmOS+PnPNXq8W8fY9aiJ5pqbwjUZ+4LA==
+    size: 111856693
+    blockMapSize: 117833
 path: mterm-linux.AppImage
-sha512: pYRErNE+RkVyD1XlUQBLJNNY4NjS6Pa05/u4VXtxeY56z0RLNowYmwbvMgd9hhPY1qIOA2qNJrfbDNh4qg+OHQ==
-releaseDate: '2026-04-26T15:36:42.330Z'
+sha512: Gog0pFkyqSMw4LuW27r/7y1uvLaJJVoBq+UKVgg+nU1TGVvkZv1xQUTmOS+PnPNXq8W8fY9aiJ5pqbwjUZ+4LA==
+releaseDate: '2026-11-28T04:22:03.212Z'

@@ -1,8 +1,8 @@
-version: 1.0.6
+version: 1.0.7
 files:
   - url: mterm-Setup.exe
-    sha512: AlhM2vot7tddvS9M+l8dfPUeWydljbXXZkoyK+kNoOSDfdG8WdTKL7LJCTB5l26fHwxmKjLKo8mztu+YUUykqA==
-    size: 92648890
+    sha512: C2Tp5FXVj4YovBuwhCyYMpciikAFGx5f5r5VUPqegAzlw3JMN0ItXDwRzrWIAUG1WLYQOBSQh+kj6RXksseSfw==
+    size: 86931097
 path: mterm-Setup.exe
-sha512: AlhM2vot7tddvS9M+l8dfPUeWydljbXXZkoyK+kNoOSDfdG8WdTKL7LJCTB5l26fHwxmKjLKo8mztu+YUUykqA==
-releaseDate: '2026-04-26T15:36:42.330Z'
+sha512: C2Tp5FXVj4YovBuwhCyYMpciikAFGx5f5r5VUPqegAzlw3JMN0ItXDwRzrWIAUG1WLYQOBSQh+kj6RXksseSfw==
+releaseDate: '2026-11-28T04:07:17.175Z'
