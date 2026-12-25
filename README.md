@@ -32,9 +32,11 @@ With **mterm**, Burmese stays readable, clean, and correctly shaped.
 
 ---
 
-## 🩸 Made with Blood — macOS v1.0.9
+## 🩸 Made with Blood — macOS v1.0.10
 
 The Apple Silicon edition replaces bundled Electron and Node.js with a native Blood PTY and the system WebKit host while retaining mterm's Myanmar-aware renderer. Requires macOS 15 or newer. Signed and notarized by Apple. The macOS ZIP is just 2.03 MiB.
+
+1.0.10 removes the title strip and all three native window buttons. Drag the invisible top area to move the window; Cmd+T opens an independent terminal window instead of an overlapping native tab bar.
 
 The 1.0.9 hotfix restores native glass/opacity and title-free chrome, adds the Blood theme, fixes custom-location CLI discovery, and composes standalone Myanmar pre-vowel input at ZLE boundaries.
 
@@ -61,10 +63,10 @@ The prototype measured 4.36× faster first shell response and 29.3× lower helpe
   Burmese logs, Unicode paths, and localized terminal output stay readable.
 
 ### Download
-Latest macOS Apple Silicon version: **v1.0.9**. Windows and Linux: **v1.0.7**.
+Latest macOS Apple Silicon version: **v1.0.10**. Windows and Linux: **v1.0.7**.
 
 - **First-party download (recommended for Myanmar)**: [mterm.thelapyae.com](https://mterm.thelapyae.com/). No GitHub access required for the macOS download.
-- **macOS (Apple Silicon / M-series Macs)**: [mterm-mac-arm64.dmg](https://github.com/thelapyae/mterm/releases/download/v1.0.9/mterm-mac-arm64.dmg)
+- **macOS (Apple Silicon / M-series Macs)**: [mterm-mac-arm64.dmg](https://github.com/thelapyae/mterm/releases/download/v1.0.10/mterm-mac-arm64.dmg)
 - **Homebrew (macOS Apple Silicon)**: `brew install --cask thelapyae/mterm/mterm`
 - **Windows (most Intel/AMD PCs)**: [mterm-Setup.exe](https://github.com/thelapyae/mterm/releases/download/v1.0.7/mterm-Setup.exe)
 - **Linux x64 (most Intel/AMD PCs)**: [mterm-linux.AppImage](https://github.com/thelapyae/mterm/releases/download/v1.0.7/mterm-linux.AppImage)
@@ -73,7 +75,7 @@ Latest macOS Apple Silicon version: **v1.0.9**. Windows and Linux: **v1.0.7**.
 ### Which one should I install?
 
 - 🍎 **Use macOS ARM64** if you are on a modern MacBook, Mac mini, or Mac Studio with an M1, M2, M3, M4, or M5 chip.
-- **Update after installing 1.0.9:** Run `mterm --update` to check for a signed update on the first-party website. Old GitHub-only clients or 1.0.8 apps opened outside Applications may need one manual install from the website first.
+- **Update after installing 1.0.10:** Run `mterm --update` to check for a signed update on the first-party website. Old GitHub-only clients or 1.0.8 apps opened outside Applications may need one manual install from the website first.
 - 🪟 **Use Windows** if you are on a normal Windows laptop or desktop with Intel or AMD.
 - 🐧 **Use Linux x64 AppImage** if your Linux machine reports `x86_64` from `uname -m`.
 - ⚙️ **Use Linux ARM64** if your Linux machine reports `aarch64` or `arm64` from `uname -m`.
