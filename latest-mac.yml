@@ -1,11 +1,11 @@
-version: 1.0.13
+version: 1.1.0
 files:
   - url: mterm-mac-arm64.zip
-    sha512: 50gHs6XKoNFOhGWdrBHmKyIBkml8wmObYxeYRSAhZ4LDjeZnLDsc2RtRqEHC9heswWF26vi5/lAxagOrw/PCUA==
-    size: 813401
+    sha512: E3LyRLsX8WvZk9tYXm6Qc1af/ALbEda5WTo+CSXcv8yM8/gtbNPhDGhdEF3ORCU8ePcc/z3VbApsspLJuiTMZQ==
+    size: 833667
   - url: mterm-mac-arm64.dmg
-    sha512: qtvTYPtKJWKgHtz6YTCjq9DflWoakNPvBqiwefeBWO9FGT+gDGeAqqbRmaltiXJMa9jFsuJFoVQuKN86O0G0rQ==
-    size: 882702
+    sha512: l4m5GO6Sil/p4M2crhfpUeKfbfovAyJca3bUd/i+trpWe9QRb6WB1a6i815liJdNRCQ3DQ4ijh+Pdqj5Wl5jFQ==
+    size: 903811
 path: mterm-mac-arm64.zip
-sha512: 50gHs6XKoNFOhGWdrBHmKyIBkml8wmObYxeYRSAhZ4LDjeZnLDsc2RtRqEHC9heswWF26vi5/lAxagOrw/PCUA==
-releaseDate: '2026-12-25T16:12:20.877Z'
+sha512: E3LyRLsX8WvZk9tYXm6Qc1af/ALbEda5WTo+CSXcv8yM8/gtbNPhDGhdEF3ORCU8ePcc/z3VbApsspLJuiTMZQ==
+releaseDate: '2026-12-25T19:20:15.694Z'

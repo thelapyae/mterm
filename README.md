@@ -32,11 +32,11 @@ With **mterm**, Burmese stays readable, clean, and correctly shaped.
 
 ---
 
-## 🩸 Made with Blood — macOS v1.0.13
+## 🩸 Made with Blood — macOS v1.1.0
 
-Smaller, faster, and better Myanmar typing. The redesigned native experience has no bundled fonts; choose installed terminal and Myanmar fonts separately in Settings. The Apple-notarized Apple Silicon ZIP is 813 KB and requires macOS 15 or later.
+Smaller, faster, and better Myanmar typing. The redesigned native experience has no bundled fonts; choose installed terminal and Myanmar fonts separately in Settings. The Apple-notarized Apple Silicon ZIP is 834 KB and requires macOS 15 or later.
 
-This release improves text sharpness on Retina and high-resolution displays and refreshes the Blood theme with deep Blood Red and pure white text, retaining Myanmar combining-mark input, backspace, responsiveness and background resource improvements from 1.0.12. Compact native Settings restore theme previews, opacity and the separate font controls. Existing native window shortcuts remain available. Install a Nerd Font separately if your shell theme needs it.
+This release improves mixed Burmese and English text, makes terminal application borders and compact rows clearer, adapts native theme settings, and adds Command + / Command − zoom. In zsh and OpenCode, Command + A selects current input, Backspace deletes it, and Command + Z restores it. Settings open as a centered overlay with a blurred terminal background. Existing native window shortcuts remain available. Install a Nerd Font separately if your shell theme needs it.
 
 ## ✅ What mterm fixes
 
@@ -59,10 +59,10 @@ This release improves text sharpness on Retina and high-resolution displays and 
   Burmese logs, Unicode paths, and localized terminal output stay readable.
 
 ### Download
-Latest macOS Apple Silicon version: **v1.0.13**. Windows and Linux: **v1.0.7**.
+Latest macOS Apple Silicon version: **v1.1.0**. Windows and Linux: **v1.0.7**.
 
 - **First-party download (recommended for Myanmar)**: [mterm.thelapyae.com](https://mterm.thelapyae.com/). No GitHub access required for the macOS download.
-- **macOS (Apple Silicon / M-series Macs)**: [mterm-mac-arm64.dmg](https://github.com/thelapyae/mterm/releases/download/v1.0.13/mterm-mac-arm64.dmg)
+- **macOS (Apple Silicon / M-series Macs)**: [mterm-mac-arm64.dmg](https://github.com/thelapyae/mterm/releases/download/v1.1.0/mterm-mac-arm64.dmg)
 - **Homebrew (macOS Apple Silicon)**: `brew install --cask thelapyae/mterm/mterm`
 - **Windows (most Intel/AMD PCs)**: [mterm-Setup.exe](https://github.com/thelapyae/mterm/releases/download/v1.0.7/mterm-Setup.exe)
 - **Linux x64 (most Intel/AMD PCs)**: [mterm-linux.AppImage](https://github.com/thelapyae/mterm/releases/download/v1.0.7/mterm-linux.AppImage)
