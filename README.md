@@ -38,7 +38,7 @@ Smaller, faster, and better Myanmar typing. The redesigned native experience has
 
 Mterm is now an agentic terminal for Apple Silicon: split panes right or down, drag separators to resize, and navigate your local agent histories grouped by folder or agent. Click or use the keyboard to resume supported Codex, Claude Code, OpenCode, Pi, and Hermes sessions. The sidebar is independently opaque, theme-aware and resizable. Native window dragging and resizing are easier, blank-only regions no longer create selections, and Myanmar selection/copy is preserved.
 
-Run `mterm --learn` for keyboard shortcuts and `mterm --changelog` for release notes. What's New appears the first time an updated version is opened. No Electron runtime or bundled fonts. Existing Windows/Linux downloads remain v1.0.7; the new agentic features are macOS Apple Silicon only.
+Run `mterm --learn` for keyboard shortcuts and `mterm --changelog` for release notes. What's New appears the first time an updated version is opened. No Electron runtime or bundled fonts. The macOS build is stable. Windows and Linux native agentic builds are available separately as **1.2.0-beta.1**.
 
 ## ✅ What mterm fixes
 
@@ -52,7 +52,7 @@ Run `mterm --learn` for keyboard shortcuts and `mterm --changelog` for release n
   Press `⌘ + ,` on macOS or `Ctrl + ,` on Windows/Linux to switch themes instantly.
 
 - 🔤 **Choose installed fonts**  
-  On current macOS, select terminal and Myanmar fonts separately in Settings. For Powerline/Nerd icons, install your preferred Nerd Font first. Earlier Windows/Linux downloads are unchanged.
+  On current macOS, select terminal and Myanmar fonts separately in Settings. For Powerline/Nerd icons, install your preferred Nerd Font first. The optional native Windows/Linux beta also uses installed system fonts; earlier downloads remain available.
 
 - 🪟 **Native macOS windows**
   Command + T opens an independent terminal window. Drag the top edge to move the window.
@@ -61,14 +61,15 @@ Run `mterm --learn` for keyboard shortcuts and `mterm --changelog` for release n
   Burmese logs, Unicode paths, and localized terminal output stay readable.
 
 ### Download
-Latest macOS Apple Silicon version: **v1.2.0**. Windows and Linux: **v1.0.7**.
+Latest macOS Apple Silicon stable version: **v1.2.0**. Windows and Linux: **v1.2.0-beta.1** (optional beta).
 
 - **First-party download (recommended for Myanmar)**: [mterm.thelapyae.com](https://mterm.thelapyae.com/). No GitHub access required for the macOS download.
 - **macOS (Apple Silicon / M-series Macs)**: [mterm-mac-arm64.dmg](https://github.com/thelapyae/mterm/releases/download/v1.2.0/mterm-mac-arm64.dmg)
 - **Homebrew (macOS Apple Silicon)**: `brew install --cask thelapyae/mterm/mterm`
-- **Windows (most Intel/AMD PCs)**: [mterm-Setup.exe](https://github.com/thelapyae/mterm/releases/download/v1.0.7/mterm-Setup.exe)
-- **Linux x64 (most Intel/AMD PCs)**: [mterm-linux.AppImage](https://github.com/thelapyae/mterm/releases/download/v1.0.7/mterm-linux.AppImage)
-- **Linux ARM64 (Apple Silicon VMs, ARM laptops, Raspberry Pi class devices)**: [mterm-linux-arm64.tar.gz](https://github.com/thelapyae/mterm/releases/download/v1.0.7/mterm-linux-arm64.tar.gz)
+- **Windows and Linux native beta**: [1.2.0-beta.1 release](https://github.com/thelapyae/mterm/releases/tag/v1.2.0-beta.1) · [first-party downloads](https://mterm.thelapyae.com/). These are optional beta builds; please report issues.
+- **Windows previous release (most Intel/AMD PCs)**: [mterm-Setup.exe](https://github.com/thelapyae/mterm/releases/download/v1.0.7/mterm-Setup.exe)
+- **Linux x64 previous release (most Intel/AMD PCs)**: [mterm-linux.AppImage](https://github.com/thelapyae/mterm/releases/download/v1.0.7/mterm-linux.AppImage)
+- **Linux ARM64 previous release (Apple Silicon VMs, ARM laptops, Raspberry Pi class devices)**: [mterm-linux-arm64.tar.gz](https://github.com/thelapyae/mterm/releases/download/v1.0.7/mterm-linux-arm64.tar.gz)
 
 ### Which one should I install?
 
@@ -79,6 +80,9 @@ Latest macOS Apple Silicon version: **v1.2.0**. Windows and Linux: **v1.0.7**.
 - ⚙️ **Use Linux ARM64** if your Linux machine reports `aarch64` or `arm64` from `uname -m`.
 
 ### Linux note
+
+- Native beta uses X11/XWayland and existing OS graphics libraries and installed fonts. Extract the architecture-appropriate `.tar.xz` and run `mterm`. Native Wayland-only and physical Myanmar IME testing remain beta limitations.
+- Previous release downloads remain available below.
 
 - 📦 **Linux x64** ships as an AppImage and is the easiest option for normal desktop Linux PCs.
 - 🧩 **Linux ARM64** currently ships as a `.tar.gz` archive instead of AppImage. Extract it and run `mterm` from the unpacked folder.
