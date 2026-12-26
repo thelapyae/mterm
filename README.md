@@ -32,11 +32,13 @@ With **mterm**, Burmese stays readable, clean, and correctly shaped.
 
 ---
 
-## 🩸 Made with Blood — macOS v1.1.0
+## 🩸 From a Terminal to an Agentic Terminal — macOS v1.2.0
 
-Smaller, faster, and better Myanmar typing. The redesigned native experience has no bundled fonts; choose installed terminal and Myanmar fonts separately in Settings. The Apple-notarized Apple Silicon ZIP is 834 KB and requires macOS 15 or later.
+Smaller, faster, and better Myanmar typing. The redesigned native experience has no bundled fonts; choose installed terminal and Myanmar fonts separately in Settings. The Apple-notarized Apple Silicon ZIP is 912 KB and requires macOS 15 or later.
 
-This release improves mixed Burmese and English text, makes terminal application borders and compact rows clearer, adapts native theme settings, and adds Command + / Command − zoom. In zsh and OpenCode, Command + A selects current input, Backspace deletes it, and Command + Z restores it. Settings open as a centered overlay with a blurred terminal background. Existing native window shortcuts remain available. Install a Nerd Font separately if your shell theme needs it.
+Mterm is now an agentic terminal for Apple Silicon: split panes right or down, drag separators to resize, and navigate your local agent histories grouped by folder or agent. Click or use the keyboard to resume supported Codex, Claude Code, OpenCode, Pi, and Hermes sessions. The sidebar is independently opaque, theme-aware and resizable. Native window dragging and resizing are easier, blank-only regions no longer create selections, and Myanmar selection/copy is preserved.
+
+Run `mterm --learn` for keyboard shortcuts and `mterm --changelog` for release notes. What's New appears the first time an updated version is opened. No Electron runtime or bundled fonts. Existing Windows/Linux downloads remain v1.0.7; the new agentic features are macOS Apple Silicon only.
 
 ## ✅ What mterm fixes
 
@@ -59,10 +61,10 @@ This release improves mixed Burmese and English text, makes terminal application
   Burmese logs, Unicode paths, and localized terminal output stay readable.
 
 ### Download
-Latest macOS Apple Silicon version: **v1.1.0**. Windows and Linux: **v1.0.7**.
+Latest macOS Apple Silicon version: **v1.2.0**. Windows and Linux: **v1.0.7**.
 
 - **First-party download (recommended for Myanmar)**: [mterm.thelapyae.com](https://mterm.thelapyae.com/). No GitHub access required for the macOS download.
-- **macOS (Apple Silicon / M-series Macs)**: [mterm-mac-arm64.dmg](https://github.com/thelapyae/mterm/releases/download/v1.1.0/mterm-mac-arm64.dmg)
+- **macOS (Apple Silicon / M-series Macs)**: [mterm-mac-arm64.dmg](https://github.com/thelapyae/mterm/releases/download/v1.2.0/mterm-mac-arm64.dmg)
 - **Homebrew (macOS Apple Silicon)**: `brew install --cask thelapyae/mterm/mterm`
 - **Windows (most Intel/AMD PCs)**: [mterm-Setup.exe](https://github.com/thelapyae/mterm/releases/download/v1.0.7/mterm-Setup.exe)
 - **Linux x64 (most Intel/AMD PCs)**: [mterm-linux.AppImage](https://github.com/thelapyae/mterm/releases/download/v1.0.7/mterm-linux.AppImage)
